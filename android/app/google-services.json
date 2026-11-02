@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "686971670006",
+    "project_id": "messmate--student-app-2026",
+    "storage_bucket": "messmate--student-app-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:686971670006:android:e2bc02b7e223c2c8dd8bd7",
+        "android_client_info": {
+          "package_name": "com.example.messmate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAueu-Tb_hq-T7Hgx19ue7xUwh_hZJHlzI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
