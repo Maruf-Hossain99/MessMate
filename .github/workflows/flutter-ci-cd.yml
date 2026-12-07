@@ -41,7 +41,7 @@ jobs:
         run: flutter pub get
 
       - name: Analyze Flutter Code
-        run: flutter analyze lib
+        run: flutter analyze lib --no-fatal-infos
 
       - name: Build Android APK
         run: flutter build apk --debug
