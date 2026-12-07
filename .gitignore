@@ -46,3 +46,18 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# MessMate local and sensitive files
+.venv_meal_model/
+backups/
+*.backup
+.env
+.env.*
+!.env.example
+
+# Signing keys and private credentials
+key.properties
+*.jks
+*.keystore
+service-account*.json
+*firebase-adminsdk*.json

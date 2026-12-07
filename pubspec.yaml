@@ -37,7 +37,15 @@ dependencies:
   firebase_core: ^4.15.0
   firebase_auth: ^6.7.0
   cloud_firestore: ^6.10.2
-
+  flutter_map: ^8.3.2
+  latlong2: ^0.10.1
+  video_player: ^2.14.1
+  graphql_flutter: ^5.3.0
+  firebase_ai: ^4.0.0
+  firebase_app_check: ^0.4.9
+  tflite_flutter: ^0.12.1
+  pdf: ^3.13.1
+  printing: ^5.15.1
 dev_dependencies:
   flutter_test:
     sdk: flutter
@@ -59,6 +67,11 @@ flutter:
   # included with your application, so that you can use the icons in
   # the material Icons class.
   uses-material-design: true
+
+  assets:
+    - assets/models/
+    - assets/fonts/NotoSansBengali-Regular.ttf
+    - assets/fonts/NotoSansBengali-Bold.ttf
 
   # To add assets to your application, add an assets section, like this:
   # assets:
@@ -90,3 +103,4 @@ flutter:
   #
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/to/font-from-package
+ 
